@@ -1,1 +1,0 @@
-import{C as e}from"./index-D8y9ixdH.js";var t=e();function n({title:e,children:n}){return(0,t.jsxs)(`div`,{className:`section-head`,children:[(0,t.jsx)(`h2`,{children:e}),n]})}export{n as t};
